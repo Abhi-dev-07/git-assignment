@@ -1,2 +1,3 @@
 Abhishek Kumar
 Pune
+Skills: Python, SQL
